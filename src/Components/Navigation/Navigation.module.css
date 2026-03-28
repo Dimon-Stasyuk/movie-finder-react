@@ -1,0 +1,11 @@
+.container {
+  padding: 20px;
+
+  box-shadow: -1px 1px 10px -2px rgba(0, 0, 0, 0.8);
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
